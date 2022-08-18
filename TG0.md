@@ -18,15 +18,16 @@ Entre os tópicos, temos:
 3. Um sistema que irá atuar como um bot no serviço de comunicação "Discord" como função principal de reproduzir músicas, aúdios, sons ou avisos durante alguma chamada no serviço.
 4. Usuários que utilizam o serviço de comunicação Discord.
 5. 
-> 1° Etapa: Avaliar viabilização do serviço.
-> 2° Etapa: Criar o sistema a partir de acordo com a viabilização da 1° etapa.
-> 3° Etapa: Lançamento do serviços para teste via hospedagem em nuvem.
-> 4° Ajustes finais no código do sistema.
-> 5° Lançamento do projeto final.
+<br> 1° Etapa: Avaliar viabilização do serviço.
+<br> 2° Etapa: Criar o sistema a partir de acordo com a viabilização da 1° etapa.
+<br> 3° Etapa: Lançamento do serviços para teste via hospedagem em nuvem.
+<br> 4° Ajustes finais no código do sistema.
+<br> 5° Lançamento do projeto final.
 6. Recursos:
-    Discord.
-    Programação na linguagem escolhida na etapa 1.
-    Bibliotecas de acordo com seleção na etapa 1.
-    Serviço de Hospedagem em nuvem.
-7. A qualidade do sistema será definida com base na funcionalidade total da reprodução de músicas.
+    Programadores;
+    Discord;
+    Programação na linguagem escolhida na etapa 1;
+    Bibliotecas de acordo com seleção na etapa 1;
+    Serviço de Hospedagem em nuvem;
+7. A qualidade do sistema será definida com base na funcionalidade total da reprodução de músicas com um sistema intuitivo.
 8. O maior risco que existe no projeto hoje é ele ser "Derrubado", igual os outros serviços, com uma solicitação de DMCA.
