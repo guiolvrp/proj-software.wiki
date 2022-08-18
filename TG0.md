@@ -18,11 +18,11 @@ Entre os tópicos, temos:
 3. Um sistema que irá atuar como um bot no serviço de comunicação "Discord" como função principal de reproduzir músicas, aúdios, sons ou avisos durante alguma chamada no serviço.
 4. Usuários que utilizam o serviço de comunicação Discord.
 5. 
-   1° Etapa: Avaliar viabilização do serviço.
-   2° Etapa: Criar o sistema a partir de acordo com a viabilização da 1° etapa.
-   3° Etapa: Lançamento do serviços para teste via hospedagem em nuvem.
-   4° Ajustes finais no código do sistema.
-   5° Lançamento do projeto final.
+> 1° Etapa: Avaliar viabilização do serviço.
+> 2° Etapa: Criar o sistema a partir de acordo com a viabilização da 1° etapa.
+> 3° Etapa: Lançamento do serviços para teste via hospedagem em nuvem.
+> 4° Ajustes finais no código do sistema.
+> 5° Lançamento do projeto final.
 6. Recursos:
     Discord.
     Programação na linguagem escolhida na etapa 1.
