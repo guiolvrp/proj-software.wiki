@@ -1,1 +1,1 @@
-![](https://cdn.discordapp.com/attachments/757613930716725252/1045352953797693500/image.png)
+![](https://cdn.discordapp.com/attachments/757613930716725252/1045354146167001139/image.png)
